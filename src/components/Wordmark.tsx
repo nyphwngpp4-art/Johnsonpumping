@@ -2,7 +2,7 @@ export default function Wordmark({ light = false }: { light?: boolean }) {
   return (
     <span className="flex flex-col leading-none">
       <span
-        className={`font-display text-lg tracking-wide sm:text-xl ${
+        className={`font-display text-base tracking-wide whitespace-nowrap sm:text-xl ${
           light ? 'text-cream-50' : 'text-forest-800'
         }`}
       >
